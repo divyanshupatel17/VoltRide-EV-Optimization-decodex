@@ -1,0 +1,28 @@
+# DecodeX 2026 - Business Case Study Details
+
+**Status**: Shortlisted for Next Round
+**Deadline**: 16th Feb 2026
+**Submission Link**: [Apna Contest Page](https://apna.co/contests/nl-dalmia-synapse-decodex-2026)
+
+## Case Study: VoltRide
+**Title**: "VoltRide: When Green Growth Meets Operational Reality"
+**Key Documents**:
+- Case Study Overview
+- Dataset
+- Supplementary Notes
+
+## Submission Guidelines
+- **Format**: Single ZIP folder containing:
+    1. **Mandatory**: MS Word Document (1200–1500 words)
+    2. **Optional**: Supporting files (Excel, PowerBI, Python/R output)
+- **Word Doc Content**:
+    - Executive Summary
+    - Problem Understanding
+    - Data Analysis & Insights
+    - Application of Tools
+    - Recommendations (Actionable)
+    - Assumptions & Conclusion
+
+## Contact
+- **Email**: compete@apna.co
+- **Organizer**: Team NLD Synapse
